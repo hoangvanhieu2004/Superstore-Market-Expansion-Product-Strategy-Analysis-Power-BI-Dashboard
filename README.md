@@ -1,6 +1,6 @@
 ![Superstore Sales Performance Dashboard](Images/Page_1.png)
 
-# 📊 Which Markets to Expand & Which Products to Prioritize – Global Superstore | Power BI
+# 📊 Market Expansion & Product Strategy | Power BI
 
 _Market expansion and product strategy analysis for a fast-growing multi-category retailer._
 
