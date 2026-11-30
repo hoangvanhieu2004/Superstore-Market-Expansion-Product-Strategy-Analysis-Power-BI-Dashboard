@@ -190,11 +190,12 @@ Figures compare 2014 with 2013, whole company.
 
 👉🏻 Based on the insights above, we recommend the **Senior Manager** consider the following:
 
-📌 Key Takeaways:
-✔️ **Expand where growth and margin go together: EU first.** It is the largest growth contributor (+8.2 points) with a margin above the company level.
-✔️ **Fix before you grow in EMEA and Southeast Asia.** Both grow or sell a lot but at thin margins (7.5% and 2.7%); set a margin floor before adding investment.
-✔️ **Stop the bleeding in Tables and loss-making lines.** Tables alone loses 30.5K; loss-making lines cost about 62% of yearly profit.
-✔️ **Prioritize strategic products: Copiers, Appliances, Art**, while addressing their higher return rates.
+| # | Key Insight | Recommendation | Owner |
+|---|---|---|---|
+| 1 | **EU is the only market growing fast with healthy margin**: largest growth contributor (+8.2 points), +36.8% sales, 12.4% margin | Expand in EU first, starting with EU Central and EU South | Senior Manager, EU sales team |
+| 2 | **EMEA and Southeast Asia grow but earn thin margins**: 7.5% and 2.7%; Turkey lost 30.5K | Set a minimum margin floor and review pricing and discounts before adding investment | EMEA & APAC sales teams |
+| 3 | **Tables and loss-making lines drain profit**: Tables loses 30.5K; loss-making lines total ~310K, about 62% of yearly profit | Act on Tables now (raise prices, change supplier or discontinue); review loss-making lines | Category & pricing team |
+| 4 | **Copiers, Appliances and Art grow fast with good margins** (Copiers +32.5% at 18.9%, Appliances +41.1% at 14.7%), but have higher return rates | Prioritize investment in these groups while checking quality and delivery | Category team |
 
 **Limitations:**
 - No discount or shipping cost fields, so the data cannot explain *why* Tables or EMEA lose money; pricing and discount recommendations are hypotheses to test.
